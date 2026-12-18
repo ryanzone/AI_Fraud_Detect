@@ -31,3 +31,6 @@ Thumbs.db
 ml_models/**/Dataset/
 ml_models/audio_model/UK/
 ml_models/audio_model/USA/
+# Large datasets
+ml_models/text_model/payments.csv
+*.csv

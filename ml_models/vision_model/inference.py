@@ -3,7 +3,7 @@ import torch.nn.functional as F
 from PIL import Image
 from torchvision import transforms
 
-from vision_model.model import get_model
+from .model import get_model
 
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")

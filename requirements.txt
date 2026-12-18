@@ -23,7 +23,8 @@ opencv-python
 # NLP Utilities
 nltk
 
-# Vector DB
+# Database & Vectors
+supabase
 
 # Security
 PyJWT
